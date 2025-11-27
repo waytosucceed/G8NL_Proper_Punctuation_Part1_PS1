@@ -1,0 +1,122 @@
+{
+  "heading": "Proper Punctuation Part 1",
+  "topics": [
+    {
+      "heading": "Proper Punctuation Part 1",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Which sentence correctly uses a colon to introduce a list?"],
+    "options": [
+      { "text": "The mission included: calculations, simulations and safety protocols." },
+      { "text": "The mission included the following calculations, simulations, and safety protocols." },
+      { "text": "The mission included the following: calculations, simulations, and safety protocols." },
+      { "text": "The mission: included calculations, simulations, and safety protocols." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which of the following sentences misuses commas?"],
+    "options": [
+      { "text": "During the briefing, the technician adjusted the panel, recalibrated the sensors, and logged the data." },
+      { "text": "The intern, eager and inexperienced, volunteered to assist with the final inspection." },
+      { "text": "She checked the alignment, and began documenting the errors found during the test run." },
+      { "text": "The team celebrated quietly, respectfully, and gratefully after the success was announced." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["Choose the correct punctuation for the following sentence:", "The lead engineer reviewed the final protocol she approved the launch sequence shortly after."],
+    "options": [
+      { "text": "The lead engineer reviewed the final protocol; she approved the launch sequence shortly after." },
+      { "text": "The lead engineer reviewed the final protocol, she approved the launch sequence shortly after." },
+      { "text": "The lead engineer reviewed the final protocol: she approved the launch sequence shortly after." },
+      { "text": "The lead engineer reviewed the final protocol, approved the launch sequence shortly after." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which of the following sentences misuses punctuation with a direct address?"],
+    "options": [
+      { "text": "Doctor, can you confirm the telemetry data?" },
+      { "text": "Can you confirm the telemetry data, Doctor?" },
+      { "text": "Can you confirm, the telemetry data Doctor?" },
+      { "text": "Doctor, we’re ready for the final stage of testing." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which sentence correctly uses a semicolon before a conjunctive adverb?"],
+    "options": [
+      { "text": "The sample; was preserved however the container was compromised." },
+      { "text": "The sample was preserved: however, the container was compromised." },
+      { "text": "The sample was preserved; the container, was compromised." },
+      { "text": "The sample was preserved; however, the container was compromised." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": ["Which of the following sentences incorrectly uses a colon?"],
+    "options": [
+      { "text": "The astronaut packed only the essentials: oxygen, rations, tools, and a communication unit." },
+      { "text": "The checklist was: safety tests, fuel level verification, and crew readiness." },
+      { "text": "The next phase is crucial: it determines the entire mission’s success." },
+      { "text": "There was no doubt about it: the launch had to be delayed." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which sentence misuses a semicolon?"],
+    "options": [
+      { "text": "The solar panels were deployed; the signal was clear." },
+      { "text": "He reviewed the report carefully; and submitted it to the director." },
+      { "text": "The probe malfunctioned; however, the backup system activated automatically." },
+      { "text": "The night was quiet; stars shimmered through the dome above." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["Which of the following sentences contains a correct use of commas in a complex sentence?"],
+    "options": [
+      { "text": "Since the simulation failed the team decided to rerun it." },
+      { "text": "When the valves are sealed properly, pressure remains stable." },
+      { "text": "If they want to continue they will have to adjust the coordinates." },
+      { "text": "Because the command sequence was lost they had to reprogram the module." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Which sentence shows correct punctuation of coordinate adjectives?"],
+    "options": [
+      { "text": "The experienced, dedicated team worked tirelessly." },
+      { "text": "The quiet dark chamber echoed with distant vibrations." },
+      { "text": "The metal, cylindrical, engine began to overheat." },
+      { "text": "The rugged and, reliable shuttle was chosen for the mission." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["Which sentence is punctuated correctly when addressing someone directly?"],
+    "options": [
+      { "text": "Officer can you verify the data logs before we proceed?" },
+      { "text": "Officer, can you verify the data logs, before we proceed?" },
+      { "text": "Officer can you, verify the data logs before we proceed?" },
+      { "text": "Officer, can you verify the data logs before we proceed?" }
+    ],
+    "answer": 3
+  }
+]
+
+
+    }
+  ]
+}
